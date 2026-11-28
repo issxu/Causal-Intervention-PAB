@@ -4,6 +4,13 @@ Code for the paper **"Causal Intervention with LMMs: Generative Text Facilitates
 
 This repository provides an X2-VLM-based text-to-image retrieval pipeline for fine-grained pedestrian anomaly behavior search on the PAB benchmark. The training pipeline supports multiple captions and action-/appearance-aware negative captions.
 
+[[Paper](https://aclanthology.org/2026.findings-emnlp.225/)]
+
+<p align="center">
+  <img src="assets/figure1.png" alt="Figure 1: Motivation for causal intervention in fine-grained pedestrian anomaly behavior retrieval" width="100%">
+</p>
+<p align="center"><em>Figure 1. Motivation. Our LMM-based causal intervention mitigates narrative style bias and visual context confounding.</em></p>
+
 ## Repository Structure
 
 ```text
